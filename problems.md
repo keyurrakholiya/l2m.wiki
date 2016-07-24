@@ -14,12 +14,12 @@ chronic stochastic effects
 Future human explorers will be exposed to the lunar radiation environment for long
 durations. To this end it is vital to improve our understanding of the radiation environment
 and its effects on human physiology. Investigations on the Moon by ESA’s First Lunar
-Lander can contribute significantly to this by achieving the following objectives.
+Lander can contribute significantly to this by achieving the following objectives.   
 • Improve current space weather forecast from the Moon to improve early
-warning systems for crews
-• Quantify the radiation risks to human lunar exploration due to GCRs  
-• Improve current understanding of the response of biological systems to  
-radiation damage in the integrated lunar environment such that risks  
+warning systems for crews   
+• Quantify the radiation risks to human lunar exploration due to GCRs    
+• Improve current understanding of the response of biological systems to    
+radiation damage in the integrated lunar environment such that risks    
 assessment for humans can be improved  
 • Determine the radiation shielding properties of lunar regolith
 
