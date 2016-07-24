@@ -1,5 +1,4 @@
-# physiological problems to human
- 20/07/2016
+# 20/07/2016 physiological problems to human 
 
 1 acute risks.
 2 stochastic risks.(chronic exposure to gcr, 100 times than earth during solar minimum.)
@@ -10,8 +9,7 @@ chronic stochastic effects
 1.induction of late occuring cancers-> primary parameter to set the max allowable doses to astronauts. 
 2.cataracts->progress linearly with exposure time to GCR 
 
-24-jul-2016
-# Health effects of radiation - potential objectives
+# 24-jul-2016 Health effects of radiation - potential objectives
 
 Future human explorers will be exposed to the lunar radiation environment for long
 durations. To this end it is vital to improve our understanding of the radiation environment
@@ -25,8 +23,7 @@ radiation damage in the integrated lunar environment such that risks
 assessment for humans can be improved
 • Determine the radiation shielding properties of lunar regolith
 
-5.1.3.1 
-# Improve current space weather forecast from the Moon to improve early warning systems for crews
+# 5.1.3.1 Improve current space weather forecast from the Moon to improve early warning systems for crews
 
 For acute radiation effects due to SEPs the primary emphasis for investigations should be
 to allow advance warning of the arrival of SEPs, thus allowing time for astronauts to move
