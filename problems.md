@@ -31,7 +31,8 @@ to an area of safety and reducing the risk of exposure to large solar particle e
 capabilities for predicting SEP fluxes with reasonable accuracy are very limited [RD 24].
 However, it has been shown that detection of relativistic solar electrons may enable up to
 one hour’s notice of impending proton events and allow prediction of the integral number
-of protons [RD 25]. These findings not only provide evidence of up to a one hour early
+of protons [RD 25]. 
+These findings not only provide evidence of up to a one hour early
 detection capability, but may also allow prediction of the significance of an event. Based on
 these observations, it could be possible to eventually build a solar particle alert station on
 the Moon, with electron current detectors used to predict the arrival and intensity of SEP in
@@ -47,11 +48,11 @@ The fluxes of relativistic solar electrons are also required during illumination
 energy range 0.3 – 1.2 MeV)). Fluxes can vary in the range 1-10000 MeV cm-2 s-1 sr-1. It
 may also be beneficial to measure solar X-rays in the energy rage 0.5 – 7.7 keV. Solar X-ray
 fluxes can vary in the in the range 104 – 107 photons cm-2 s-1 keV-1 (at 2 keV).
+
 The development of space weather forecasting capabilities for future deployment on the
 Moon may not require investigation on the Moon’s surface and may be achieved from
 orbits, outside of the magnetosphere. However the nature of weather forecasting is to build
 a model to accurately predict the weather at a specific location and at a specific time. Using
 a ground station to ground truth these models is important because, when used for real,
-this is what must be done. Space weather forecasting could also become a European
-contribution to a lunar infrastructure if the reliability of the technique can be
-demonstrated. For this reason this should be a medium priority objective, which can probably be achieved through augmentation of a radiation monitor already planned for other applications.
+this is what must be done. 
+Space weather forecasting could also become a European contribution to a lunar infrastructure if the reliability of the technique can be demonstrated. For this reason this should be a medium priority objective, which can probably be achieved through augmentation of a radiation monitor already planned for other applications.
